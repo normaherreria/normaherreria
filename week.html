@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Programming</title>
+</head>
+
+<body>
+
+    <h1>WEB PROGRAMMING</h1>
+
+    <button onclick="showWeek(1)">WEEK 1</button>
+    <button onclick="showWeek(2)">WEEK 2</button>
+    <button onclick="showWeek(3)">WEEK 3</button>
+    <button onclick="showWeek(4)">WEEK 4</button>
+    <button onclick="showWeek(5)">WEEK 5</button>
+    <button onclick="showWeek(6)">WEEK 6</button>
+
+    <hr>
+
+    <div id="output"></div>
+
+    <script>
+
+        function showWeek(week) {
+
+            let output = document.getElementById("output");
+
+            if (week == 1) {
+
+                output.innerHTML = `
+                    <iframe
+                        src="week1/index.html"
+                        width="100%"
+                        height="700">
+                    </iframe>
+                `;
+
+            }
+
+            else if (week == 2) {
+
+                output.innerHTML = `
+                    <iframe
+                        src="week2/index.html"
+                        width="100%"
+                        height="700"
+                        style="border:none;">
+                    </iframe>
+                `;
+
+            }
+
+            else if (week == 3) {
+                output.innerHTML = "<h1>WEEK 3</h1>";
+            }
+
+            else if (week == 4) {
+                output.innerHTML = "<h1>WEEK 4</h1>";
+            }
+
+            else if (week == 5) {
+                output.innerHTML = "<h1>WEEK 5</h1>";
+            }
+
+            else if (week == 6) {
+                output.innerHTML = "<h1>WEEK 6</h1>";
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
